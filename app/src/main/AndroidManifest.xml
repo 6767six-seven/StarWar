@@ -3,8 +3,9 @@
     package="com.game.shooter">
 
     <application
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:allowBackup="true"
-        android:icon="@drawable/ic_launcher"
+        android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:theme="@style/AppTheme"
         android:resizeableActivity="true">
